@@ -1,0 +1,38 @@
+// DM Environment file for BLN.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "buttons"
+#define FILE_DIR "npcattire"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "Admin.dm"
+#include "Ban.dm"
+#include "Combat.dm"
+#include "Core.dm"
+#include "Guild.dm"
+#include "Macro.dm"
+#include "Misc.dm"
+#include "NPC.dm"
+#include "Object.dm"
+#include "Projectile.dm"
+#include "Release.dm"
+#include "Shop.dm"
+#include "Team.dm"
+#include "Technique.dm"
+#include "Turf.dm"
+#include "Verb.dm"
+#include "Weather.dm"
+#include "Zanpakutou.dm"
+#include "blnskin.dmf"
+#include "map.dmm"
+// END_INCLUDE
+
